@@ -84,11 +84,11 @@ CineSearch/
 
 ## Deploy
 
-🔗 **Site Online**: https://luizameida.github.io/Imersao_Dev_Alura/
+🔗 **Site Online**: https://luizameida.github.io/cine_search_base_de_conhecimento_de_filmes/
 
 ## Repositório
 
-📂 **Código Fonte**: https://github.com/LuizAmeida/Imersao_Dev_Alura
+📂 **Código Fonte**: https://github.com/LuizAmeida/cine_search_base_de_conhecimento_de_filmes
 
 ## Autor
 
